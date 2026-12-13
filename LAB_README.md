@@ -1,34 +1,88 @@
-# MboaChop Web — Unit 3 project
+# MboaChop Web — Lab 3
 
-The project students build in RIA 305 Unit 3 (*DOM, Events and Accessibility*).
-It continues the Unit 2 project (the typed model: catalogue, orders, basket and
-totals in whole FCFA) and adds the customer page `basket.html`: a vanilla-DOM
-basket widget drawn from Unit 2's basket model, operated with mouse, keyboard
-and screen reader, and checked by tests (Testing Library queries by role and
-name, user-event keyboard runs, a small rule checker, contrast computed in code).
+## Introduction
 
-```sh
-npm ci             # once: installs what package-lock.json pins (no new package)
-npm test           # every checkpoint; npm test -- unit3/step07 runs one step
-npm run typecheck  # tsc --noEmit: Vitest does not type-check, tsc does
-npm run dev        # http://localhost:5173/basket.html (and Unit 1's menu at /)
-npm run build      # type-check, then production build of both pages in dist/
-```
+In this third lab, I continued developing the MboaChop Web project from Lab 2.
 
-| Path | What it holds |
-|---|---|
-| `basket.html` | the customer page: landmarks, headings, labels, a toolbar, a status region and two `<template>`s |
-| `public/basket.css` | its stylesheet; colours as tokens (`--ink`, `--muted`, ...) checked for contrast |
-| `src/customer.ts` | the page's entry: loads `/data/products.json` (Zod-checked) and mounts the widget |
-| `src/widget/` | `dom.ts` (`$`, `cloneTemplate`), `catalogue.ts`, `basket-view.ts` (lines updated in place), `change.ts` (the `basketchange` event), `basket-widget.ts` (delegated listeners), `messages.ts` (live region), `toolbar.ts` (roving tabindex), `focus.ts` (focus after removal) |
-| `src/lab/propagation.ts` | Step 5's experiment: one click traced through capture, target and bubble |
-| `src/a11y/` | `audit.ts` (six automated rules, built on Testing Library's role queries), `contrast.ts` (WCAG contrast ratio) |
-| `src/checkpoints/unit3/` | one test file per Unit 3 step, and the helpers `page.ts` (load and mount the page in jsdom) and `walk.ts` (keyboard walk-through) |
-| `steps/` | `manifest.json` (which step adds which file; `00` is what Unit 2 left), `00/` (Unit 2's versions of the four files Unit 3 changes) and `01/`, `02/`, `06/`–`09/` (intermediate versions of files a later step changes) |
-| `exercises/exNN/` | lecturer copy: the solution of each "Try it" exercise and its acceptance test, as files to copy over the project |
-| `pitfalls/` | the wrong versions quoted in the pitfall boxes and the debugging corner |
+The main objective was to understand how the DOM, browser events and accessibility work together when building an interactive web page.
 
-Copied from Unit 2 (final state): everything except its `steps/`, `exercises/`
-and `pitfalls/`, unchanged. Changed: `package.json` and the lock file (version
-0.3.0 only: no new package), `vite.config.ts` (a second page in the build),
-this README.
+## What I Worked On
+
+I added a customer basket page called `basket.html`.
+
+The page allows users to interact with their basket through a simple interface. I used the JavaScript DOM to display and update basket information.
+
+I also worked on:
+
+- Selecting and manipulating HTML elements.
+- Handling browser events.
+- Understanding event propagation, including capture, target and bubble phases.
+- Using event delegation to manage user interactions.
+- Creating custom events to communicate basket changes.
+- Displaying messages through a live region.
+- Improving keyboard navigation.
+- Managing focus when an item is removed.
+- Checking accessibility using automated rules and colour contrast calculations.
+
+I used tests to check the page structure, keyboard interactions and accessibility-related behaviour.
+
+## Technologies Used
+
+- HTML
+- CSS
+- TypeScript
+- JavaScript DOM API
+- Node.js
+- npm
+- Vite
+- Vitest
+- Testing Library
+
+## Project Structure
+
+- `basket.html`: Contains the customer basket page.
+- `public/basket.css`: Contains the styles and colour definitions.
+- `src/customer.ts`: Loads the product data and starts the basket interface.
+- `src/widget/`: Contains the different functions used to display and manage the basket.
+- `src/lab/propagation.ts`: Contains the event propagation experiment.
+- `src/a11y/`: Contains accessibility checks and colour contrast calculations.
+- `src/checkpoints/unit3/`: Contains the tests for this lab.
+- `steps/`: Contains the different versions of files used during the lab.
+- `exercises/`: Contains the practical exercise solutions.
+- `pitfalls/`: Contains examples of common mistakes.
+
+## How to Run the Project
+
+To install the dependencies:
+
+    npm ci
+
+To run the tests:
+
+    npm test
+
+To check the TypeScript code:
+
+    npm run typecheck
+
+To start the development server:
+
+    npm run dev
+
+The basket page can be accessed at:
+
+    http://localhost:5173/basket.html
+
+The menu page from the previous labs is available at:
+
+    http://localhost:5173/
+
+To build the project:
+
+    npm run build
+
+## Conclusion
+
+In this lab, I learned how to make a web page interactive using the DOM and browser events. I also understood the importance of accessibility, especially for users who navigate with a keyboard or use assistive technologies.
+
+This lab helped me improve my understanding of how to create web interfaces that are both interactive and accessible.
