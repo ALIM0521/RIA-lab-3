@@ -1,88 +1,49 @@
-# MboaChop Web — Lab 3
 
-## Introduction
+# Lab 3 — DOM, Events and Accessibility
 
-In this third lab, I continued developing the MboaChop Web project from Lab 2.
+## 1. Work Done
 
-The main objective was to understand how the DOM, browser events and accessibility work together when building an interactive web page.
+In this lab, I continued developing the MboaChop project by focusing on user interaction and accessibility.
 
-## What I Worked On
+The practical work involved understanding how JavaScript communicates with HTML elements and how users interact with a web page.
 
-I added a customer basket page called `basket.html`.
+## 2. Main Activities
 
-The page allows users to interact with their basket through a simple interface. I used the JavaScript DOM to display and update basket information.
+During this lab, I worked on:
 
-I also worked on:
-
-- Selecting and manipulating HTML elements.
-- Handling browser events.
-- Understanding event propagation, including capture, target and bubble phases.
-- Using event delegation to manage user interactions.
-- Creating custom events to communicate basket changes.
-- Displaying messages through a live region.
+- Selecting and manipulating HTML elements using the DOM.
+- Responding to user actions through browser events.
+- Understanding event capturing, targeting and bubbling.
+- Using event delegation to manage multiple interactions.
+- Creating custom events to communicate changes.
+- Updating the basket interface when its content changes.
+- Displaying information using live regions.
 - Improving keyboard navigation.
-- Managing focus when an item is removed.
-- Checking accessibility using automated rules and colour contrast calculations.
+- Managing focus when elements are removed.
+- Checking colour contrast and accessibility requirements.
 
-I used tests to check the page structure, keyboard interactions and accessibility-related behaviour.
+## 3. What I Understood
 
-## Technologies Used
+I learned that the DOM allows JavaScript to access and modify elements on a web page.
 
-- HTML
-- CSS
-- TypeScript
-- JavaScript DOM API
-- Node.js
-- npm
-- Vite
-- Vitest
-- Testing Library
+I also understood how events allow a page to respond to actions such as clicking buttons or changing information.
 
-## Project Structure
+Event propagation helped me understand how an event moves through different HTML elements.
 
-- `basket.html`: Contains the customer basket page.
-- `public/basket.css`: Contains the styles and colour definitions.
-- `src/customer.ts`: Loads the product data and starts the basket interface.
-- `src/widget/`: Contains the different functions used to display and manage the basket.
-- `src/lab/propagation.ts`: Contains the event propagation experiment.
-- `src/a11y/`: Contains accessibility checks and colour contrast calculations.
-- `src/checkpoints/unit3/`: Contains the tests for this lab.
-- `steps/`: Contains the different versions of files used during the lab.
-- `exercises/`: Contains the practical exercise solutions.
-- `pitfalls/`: Contains examples of common mistakes.
+Another important lesson was accessibility. A web page should not only work with a mouse but should also be usable with a keyboard and assistive technologies.
 
-## How to Run the Project
+I also learned why focus management and clear messages are important when building interactive interfaces.
 
-To install the dependencies:
+## 4. Difficulties and Observations
 
-    npm ci
+One concept that required attention was event propagation because events can move through different elements depending on how they are handled.
 
-To run the tests:
+I also understood that making a page accessible requires more than adding visual elements. The structure, keyboard navigation, focus and messages must also be considered.
 
-    npm test
+## 5. Conclusion
 
-To check the TypeScript code:
+This lab helped me understand how to create interactive web pages using the DOM and browser events.
 
-    npm run typecheck
+It also showed me the importance of accessibility when developing applications for different users.
 
-To start the development server:
-
-    npm run dev
-
-The basket page can be accessed at:
-
-    http://localhost:5173/basket.html
-
-The menu page from the previous labs is available at:
-
-    http://localhost:5173/
-
-To build the project:
-
-    npm run build
-
-## Conclusion
-
-In this lab, I learned how to make a web page interactive using the DOM and browser events. I also understood the importance of accessibility, especially for users who navigate with a keyboard or use assistive technologies.
-
-This lab helped me improve my understanding of how to create web interfaces that are both interactive and accessible.
+After completing these three labs, I have a better understanding of web architecture, TypeScript, DOM manipulation, events and accessible interfaces.
