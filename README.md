@@ -1,31 +1,89 @@
-# Lab 3 DOM Events Accessibility — MboaChop Web
 
-This is the complete final project state supplied with the IUC RIA practical materials for this lab. It includes the application source and checkpoint tests. Intermediate step snapshots, lecturer exercise overlays and deliberate broken examples are not included in this ready-to-run copy.
+# Lab 3 — DOM, Events and Accessibility
 
-## Run on Windows (VS Code CMD terminal)
+## 1. Introduction
 
-1. Open this folder in VS Code.
-2. Run `npm ci` once to install the exact versions from `package-lock.json`.
-3. Run `npm test` to run the lab checkpoint tests.
-4. Run `npm run typecheck` to check TypeScript.
-5. Run `npm run build` to create the production build.
-6. Run `npm run dev` to start the local development server; open the URL printed in the terminal.
+In this lab, I continued developing the MboaChop Web application by focusing on DOM manipulation, event handling, and accessibility.
 
-## GitHub
+I worked on the customer basket interface, using native browser APIs to display products, manage user interactions, and improve keyboard navigation and accessibility.
 
-After testing, create an empty GitHub repository, then run these commands in this folder (replace the URL with your own repository URL):
+## 2. Objectives
 
-```cmd
-git init
-git add .
-git commit -m "Complete Lab 3 DOM Events Accessibility"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
+The main objectives of this lab were to:
+
+- Create a separate basket page.
+- Use semantic HTML elements.
+- Manipulate the DOM using JavaScript and TypeScript.
+- Display catalogue products and basket items.
+- Understand event capturing and bubbling.
+- Implement event delegation.
+- Create and handle custom events.
+- Display accessible status messages.
+- Implement keyboard navigation.
+- Manage focus when basket items are removed.
+- Improve accessible names and roles.
+- Check colour contrast.
+- Test the application and generate a production build.
+
+## 3. Technologies and Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- DOM API
+- Node.js
+- npm
+- Vite
+- Vitest
+- Testing Library
+- jsdom
+
+## 4. Project Structure
+
+- `basket.html`: Contains the customer basket page.
+- `public/basket.css`: Contains the basket page styles.
+- `src/customer.ts`: Loads application data and initializes the basket interface.
+- `src/widget/`: Contains DOM helpers, basket rendering, event handling, and keyboard navigation.
+- `src/lab/`: Contains event propagation experiments.
+- `src/a11y/`: Contains accessibility utilities and colour-contrast calculations.
+- `src/checkpoints/`: Contains tests for the lab.
+- `steps/`: Contains files related to the different development steps.
+
+## 5. Installation and Execution
+
+To install dependencies:
+
+```bash
+npm install
 ```
 
-Do not commit `node_modules/` or `dist/`; the supplied `.gitignore` excludes generated files.
+To run the tests:
 
-## Important
+```bash
+npm test
+```
 
-These folders are cumulative course milestones: Lab 2 continues Lab 1, and Lab 3 continues Lab 2. Keep each lab folder as a separate milestone/repository or commit the milestone before moving to the next one. The original student workbooks remain the authority for the required step-by-step learning tasks.
+To check TypeScript:
+
+```bash
+npm run typecheck
+```
+
+To start the development server:
+
+```bash
+npm run dev
+```
+
+To generate the production build:
+
+```bash
+npm run build
+```
+
+The main menu page is available at `/`, while the customer basket page is available at `/basket.html`.
+
+## 6. Conclusion
+
+This lab helped me understand how to create interactive web interfaces using the DOM and browser events. I also gained practical experience with keyboard navigation, focus management, semantic HTML, and accessibility principles.
